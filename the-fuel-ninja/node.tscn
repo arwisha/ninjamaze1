@@ -1,0 +1,26 @@
+[gd_scene load_steps=3 format=3 uid="uid://cr8bvrg334uml"]
+
+[ext_resource type="Texture2D" uid="uid://bj8iad8k8kip" path="res://desktop-wallpaper-black-2560x1440-lovely-black-backgrounds-fabric-day-black.jpg" id="1_sy5k4"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_j2q8x"]
+font_size = 72
+
+[node name="Node" type="Node"]
+
+[node name="TextureRect" type="TextureRect" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 19.0
+offset_bottom = 31.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_sy5k4")
+
+[node name="Label" type="Label" parent="."]
+offset_left = 430.0
+offset_top = 254.0
+offset_right = 738.0
+offset_bottom = 353.0
+text = "You Won"
+label_settings = SubResource("LabelSettings_j2q8x")
